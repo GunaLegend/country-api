@@ -1,0 +1,11 @@
+ul li {
+  list-style-type: none;
+  padding: 5px 0;
+  text-align: left;
+  
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    align-items: space-between;
+}
